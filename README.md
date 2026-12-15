@@ -30,3 +30,7 @@ O projeto inclui um workflow do GitHub Actions em `.github/workflows/pages.yml` 
 - Nunca coloque senhas, tokens, chaves de API ou dados bancários neste repositório.
 - Nenhuma venda ou receita é garantida.
 - Não há pagamentos ou anúncios ativos nesta versão.
+
+
+## Publicação
+O repositório está configurado para publicar o site pelo GitHub Actions. A publicação depende da conclusão bem-sucedida do workflow de Pages.
