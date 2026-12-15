@@ -1,67 +1,9 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10251f">
-  <meta name="description" content="Calcule quanto realmente sobra das suas entregas. Controle receita, combustível, despesas, lucro por quilômetro e por hora.">
-  <title>Rota no Lucro — Calculadora gratuita</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Rota no Lucro, início"><span class="brand-mark">R$</span><span>ROTA <b>NO LUCRO</b></span></a>
-    <span class="free-tag">FERRAMENTA GRATUITA</span>
-  </header>
-
-  <main class="container">
-    <section class="hero">
-      <p class="eyebrow">CONTROLE SIMPLES PARA QUEM FAZ ENTREGAS</p>
-      <h1>Quanto sobra<br><span>de verdade?</span></h1>
-      <p class="hero-copy">Informe o que ganhou e o que gastou. Descubra seu resultado do dia sem confundir faturamento com lucro.</p>
-    </section>
-
-    <section class="calculator card" aria-labelledby="form-title">
-      <div class="section-heading">
-        <div><p class="eyebrow">SEU DIA DE TRABALHO</p><h2 id="form-title">Preencha os valores</h2></div>
-        <button type="button" class="text-button" id="clear-button">Limpar</button>
-      </div>
-
-      <div class="field-grid">
-        <label>Quanto recebeu? (R$)<input id="revenue" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex.: 250,00"></label>
-        <label>Horas trabalhadas<input id="hours" type="number" min="0" step="0.25" inputmode="decimal" placeholder="Ex.: 8"></label>
-        <label>Quilômetros rodados<input id="km" type="number" min="0" step="0.1" inputmode="decimal" placeholder="Ex.: 120"></label>
-        <label>Combustível (R$)<input id="fuel" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex.: 60,00"></label>
-        <label>Alimentação (R$)<input id="food" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex.: 20,00"></label>
-        <label>Pedágios e estacionamento (R$)<input id="tolls" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex.: 0,00"></label>
-        <label class="full">Outros custos do dia (R$)<input id="other" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Ex.: 15,00"></label>
-      </div>
-
-      <button type="button" class="primary-button" id="calculate-button">Calcular meu resultado</button>
-      <p class="privacy-note">Seus valores ficam salvos somente neste navegador. Não enviamos seus dados para um servidor.</p>
-    </section>
-
-    <section class="results card" id="results" aria-live="polite" hidden>
-      <p class="eyebrow">RESUMO DO SEU DIA</p>
-      <p class="result-label">Seu lucro estimado</p>
-      <p class="profit" id="profit">R$ 0,00</p>
-      <div class="result-grid">
-        <div><span>Receita</span><strong id="out-revenue">R$ 0,00</strong></div>
-        <div><span>Total de custos</span><strong id="out-costs">R$ 0,00</strong></div>
-        <div><span>Lucro por hora</span><strong id="out-hour">—</strong></div>
-        <div><span>Lucro por km</span><strong id="out-km">—</strong></div>
-      </div>
-      <p class="result-message" id="result-message"></p>
-      <button type="button" class="secondary-button" id="share-button">Compartilhar resumo</button>
-    </section>
-
-    <section class="tip">
-      <span class="tip-icon">💡</span>
-      <div><strong>Uma dica importante</strong><p>O valor recebido não é o seu lucro. Reserve também uma parte para manutenção, pneus, óleo, documentação e desgaste do veículo. Você pode lançar essa reserva em “Outros custos”.</p></div>
-    </section>
-  </main>
-
-  <footer><p>ROTA NO LUCRO · Ferramenta gratuita e independente.</p><p>Os cálculos são estimativas com base nos valores informados. Não substituem controle contábil ou orientação profissional.</p></footer>
-  <script src="app.js"></script>
-</body>
-</html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10251f"><title>Painel Renda AI</title><link rel="stylesheet" href="styles.css"><style>
+.panel-wrap{max-width:960px;margin:auto;padding:36px 20px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.panel-head h1{font-size:clamp(30px,6vw,48px);margin:0;color:#10251f}.panel-head p{color:#66736b;line-height:1.5}.panel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:26px 0}.module{background:white;border:1px solid #e3eae4;border-radius:16px;padding:20px;box-shadow:0 10px 30px #183c240c}.module h2{font-size:18px;margin:8px 0}.module p{font-size:13px;color:#66736b;line-height:1.55;min-height:60px}.module a{display:inline-block;text-decoration:none;color:white;background:#1d6840;padding:11px 14px;border-radius:9px;font-weight:700;font-size:12px}.badge{font-size:10px;letter-spacing:1px;color:#43865b;font-weight:800}.notice{background:#fff8e8;border:1px solid #f0dfb5;border-radius:12px;padding:16px;color:#6a5731;font-size:13px;line-height:1.6}.small{font-size:11px;color:#879188}
+</style></head><body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">AI</span><span>RENDA <b>AI</b></span></a><span class="free-tag">CENTRAL DE FERRAMENTAS</span></header><main class="panel-wrap"><div class="panel-head"><div><p class="eyebrow">CENTRAL DE OPERAÇÕES</p><h1>Renda AI Autônoma</h1><p>Ferramentas iniciais para criar, organizar e acompanhar pequenas fontes de receita digital.</p></div></div><section class="panel-grid">
+<article class="module"><span class="badge">FERRAMENTA GRATUITA</span><h2>Rota no Lucro</h2><p>Calcule receita, despesas e lucro estimado por dia, hora e quilômetro.</p><a href="rota-no-lucro.html">Abrir calculadora</a></article>
+<article class="module"><span class="badge">PRODUTOS DIGITAIS</span><h2>Fábrica de Produtos</h2><p>Monte ideias, descrições e fichas de produtos digitais para revisar antes de publicar.</p><a href="factory.html">Abrir fábrica</a></article>
+<article class="module"><span class="badge">CONTROLE COMERCIAL</span><h2>Controle de vendas</h2><p>Registre vendas e custos manualmente e acompanhe o resultado estimado no navegador.</p><a href="sales.html">Abrir controle</a></article>
+<article class="module"><span class="badge">DIVULGAÇÃO</span><h2>Gerador de conteúdo</h2><p>Crie rascunhos de chamadas promocionais. Revise alegações e links antes de publicar.</p><a href="content.html">Abrir gerador</a></article>
+</section><div class="notice"><strong>Transparência:</strong> esta é uma primeira versão local e gratuita. Ela ainda não recebe pagamentos, não publica em redes sociais, não acessa contas de afiliados e não gera vendas automaticamente. Essas integrações exigem cadastro, autorização e testes. Não coloque senhas, tokens ou dados bancários neste site.</div><p class="small">Os dados registrados nestas ferramentas ficam no armazenamento local deste navegador. Faça cópias dos registros importantes.</p></main><footer>RENDA AI AUTÔNOMA · Ferramentas experimentais</footer></body></html>
